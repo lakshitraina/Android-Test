@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Smart Alarm"
+        android:theme="@style/Theme.Newclass">
+
+        <activity
+            android:name=".test.ActivityTrackerActivity"
+            android:exported="true"
+            android:label="Activity Tracker"
+            android:theme="@style/Theme.Newclass">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".TaskActivityNewDiff"
+            android:exported="false"
+            android:label="@string/title_activity_task_new_diff"
+            android:theme="@style/Theme.Newclass" />
+
+        <activity
+            android:name=".NotificationActivity"
+            android:exported="true"
+            android:label="@string/title_activity_notification"
+            android:theme="@style/Theme.Newclass" />
+
+        <activity
+            android:name=".alarm.AlarmActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true" />
+        <activity
+            android:name=".DataActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ClassActivity"
+            android:exported="true" />
+        <activity
+            android:name=".MainScreen"
+            android:exported="true" />
+        <activity
+            android:name=".Deintent"
+            android:exported="true" />
+
+        <!-- RECEIVERS -->
+        <receiver
+            android:name=".alarm.AlarmReceiver"
+            android:exported="false" />
+        <receiver
+            android:name=".alarm.SnoozeReceiver"
+            android:exported="false" />
+    </application>
+
+</manifest>
